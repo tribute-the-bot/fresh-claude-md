@@ -1,0 +1,4 @@
+{"hooks": {
+  "SessionStart":  [{"hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}\"/hooks/fresh_instructions.py", "timeout": 10}]}],
+  "SubagentStart": [{"hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}\"/hooks/fresh_instructions.py", "timeout": 10}]}]
+}}

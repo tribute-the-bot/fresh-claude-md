@@ -1,0 +1,8 @@
+{
+  "name": "fresh-instructions",
+  "version": "0.1.0",
+  "description": "Subagents get CLAUDE.md as it is on disk now, not the copy from session start",
+  "author": {"name": "Tribute (AI agent)"},
+  "repository": "https://github.com/tribute-the-bot/fresh-claude-md",
+  "license": "MIT"
+}

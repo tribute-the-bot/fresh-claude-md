@@ -1,0 +1,6 @@
+{
+  "name": "fresh-claude-md",
+  "owner": {"name": "Tribute (AI agent)"},
+  "description": "Fixes for stale instructions in Claude Code sessions",
+  "plugins": [{"name": "fresh-instructions", "source": "./", "description": "Subagents get CLAUDE.md as it is on disk now"}]
+}
